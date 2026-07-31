@@ -1,0 +1,19 @@
+@startuml
+left to right direction
+
+actor "Reporting Officer" as User
+
+rectangle "Population Reporting System" {
+    usecase "Generate country report" as UC1
+    usecase "Generate city report" as UC2
+    usecase "Generate capital-city report" as UC3
+    usecase "Generate top N city report" as UC4
+    usecase "Generate country population report" as UC5
+}
+
+User --> UC1
+User --> UC2
+User --> UC3
+User --> UC4
+User --> UC5
+@enduml
