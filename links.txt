@@ -1,3 +1,5 @@
 GitHub repository clone URL:
+https://github.com/mattheww2005/population-reporting-system.git
 
 Zube.io URL:
+https://zube.io/napier-485/population-reporting-system/w/workspace-1/kanban
